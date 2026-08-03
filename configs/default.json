@@ -1,0 +1,41 @@
+{
+  "random_seed": 42,
+  "data": {
+    "off_path": null,
+    "on_path": null,
+    "sampling_frequency_hz": 2000.0
+  },
+  "subject_splits": {
+    "train": [4, 16, 5, 13, 11, 24, 1, 2, 29, 3, 27, 23, 30, 22, 18, 25, 6, 20, 32, 7, 10, 14, 28],
+    "validation": [26, 0, 8, 17, 19],
+    "test": [12, 15, 9, 31, 21]
+  },
+  "preprocessing": {
+    "mode": "identity"
+  },
+  "model": {
+    "input_length": 2048,
+    "input_channels": 2,
+    "base_filters": 16,
+    "depth": 3,
+    "kernel_size": 5,
+    "learning_rate": 0.001
+  },
+  "training": {
+    "batch_size": 16,
+    "epochs": 50,
+    "early_stopping_patience": 8,
+    "reduce_lr_patience": 4
+  },
+  "evaluation": {
+    "batch_size": 16,
+    "exploratory_tail_snr_enabled": false
+  },
+  "visualization": {
+    "example_subject_id": 12,
+    "example_transient_id": 0
+  },
+  "outputs": {
+    "root": "outputs"
+  }
+}

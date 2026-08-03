@@ -1,0 +1,17 @@
+.venv/
+venv/
+.env
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+data/raw/
+data/processed/
+*.npy
+
+outputs/checkpoints/
+outputs/metrics/
+outputs/figures/
+logs/
+runs/

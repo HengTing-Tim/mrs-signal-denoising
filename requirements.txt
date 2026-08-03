@@ -1,0 +1,11 @@
+# Use a TensorFlow-supported Python version. Python 3.11 is recommended for
+# reproducibility with the original notebook's Python 3.10-era environment and
+# current Apple Silicon tooling. Versions are intentionally not pinned until a
+# compatible environment has been installed and validated.
+numpy
+matplotlib
+scikit-learn
+tensorflow
+jupyterlab
+ipykernel
+pytest
